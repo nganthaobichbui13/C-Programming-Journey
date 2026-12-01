@@ -5,7 +5,7 @@ int max,lap=1;
 scanf("%d",&n);
 scanf("%d",&a);
 max=a;lap=1;
-for(int i=0;i<n;i++){scanf("%d",&a);
+for(int i=1;i<n;i++){scanf("%d",&a);
 if (a==max){lap++;}
 if (a>max){max=a;lap=1;}}
 printf("%d %d",max, lap);
