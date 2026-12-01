@@ -1,0 +1,13 @@
+#include<stdio.h>
+int main(){
+int n,a;
+int count=0,sum=0;
+float av;
+scanf("%d",&n);
+for(int i=0;i<n;i++){scanf("%d",&a);
+if (a>0){count++;
+sum+=  a;av=(float)sum/count;}}
+if (count>0){printf("%d %d %.2f",count, sum, av);}
+else {printf("0.00");}
+return 0;
+}
